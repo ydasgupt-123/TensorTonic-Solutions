@@ -10,4 +10,6 @@ def layer_norm(x: torch.Tensor, gamma: torch.Tensor, beta: torch.Tensor, eps: fl
 
     normalized = (x-mean)/torch.sqrt(var + eps)
 
-    return gamma * normalized + beta
+    return gamma*normalized + beta
+
+    
